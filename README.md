@@ -493,6 +493,10 @@ This repository summarizes representative papers from four major methodological 
 
   🎯Sample  🌐Text  📊White-Box  🧩Strong  ⚖️Instruction Tuning
 
+- [**DMin: Scalable Training Data Influence Estimation for Diffusion Models**](https://arxiv.org/abs/2412.08637) (CVPR Findings'26)
+
+  🎯Sample  🌐Multimodal  📊White-Box  🧩Strong  ⚖️Generative
+
 ### 3. Utility Learning and Bilevel Optimization
 
 - [**Data Valuation using Reinforcement Learning**](https://arxiv.org/abs/1909.11671) (ICML'20)
